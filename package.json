@@ -17,6 +17,17 @@
     }
   },
   "devDependencies": {
-    "jest": "^29.0.0"
-  }
+    "jest": "^29.7.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ErickLima7/AP2-cobertura_de_codigo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ErickLima7/AP2-cobertura_de_codigo/issues"
+  },
+  "homepage": "https://github.com/ErickLima7/AP2-cobertura_de_codigo#readme"
 }
